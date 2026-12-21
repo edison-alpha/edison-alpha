@@ -1,4 +1,5 @@
-<img src="./assets/sky.png" width="100%" alt="edison-alpha · Full-stack developer">
+
+<img width="2172" height="724" alt="de8a5924-fb9a-4288-a37d-61082204bda2" src="https://github.com/user-attachments/assets/445a27df-423d-4c30-a7a5-2e817b5b5a72" />
 
 <p align="center">
   I build web apps and smart contracts for trading and portfolio management.

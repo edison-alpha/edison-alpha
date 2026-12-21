@@ -2,74 +2,97 @@
   <img src="./github-header-banner.png" alt="banner" />
 </p>
 
-###
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Full-stack+%26+Web3+Developer;Building+On-chain+Finance;BNB+Chain+Hackathon+Indonesia+Winner" alt="typing" />
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="60" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="60" alt="nginx logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="60" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="60" alt="redis logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" height="60" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/docker/2496ED" height="60" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=solidity" height="60" alt="solidity logo"  />
-</div>
+<p align="center">
+  <a href="LINK_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1E40AF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="LINK_TWITTER"><img src="https://img.shields.io/badge/X-1E40AF?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="LINK_DISCORD"><img src="https://img.shields.io/badge/Discord-1E40AF?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="LINK_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-1E40AF?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="LINK_DORAHACKS"><img src="https://img.shields.io/badge/DoraHacks-1E40AF?style=for-the-badge&logoColor=white" /></a>
+</p>
 
-###
+<br/>
 
-<div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  <img src="https://img.shields.io/static/v1?message=DoraHacks&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIgZmlsbD0id2hpdGUiLz48L3N2Zz4=&label=&color=FF6B00&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="dorahacks logo"  />
-</div>
+## 🔷 About
 
-###
+- Full-stack and smart contract developer, from UI to on-chain settlement
+- Focused on DeFi, tokenized assets, and the BNB Chain ecosystem
+- Working mostly with TypeScript, Rust, Python, and Solidity
 
-<div align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=edison-alpha&theme=dracula" alt="GitHub Streak" /></a>
-</div>
+<br/>
 
-###
+## 🏆 Achievements
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=edison-alpha&theme=dracula&column=4&margin-w=8&margin-h=8&no-bg=false&no-frame=false" alt="trophy graph"  />
-</div>
+<table>
+  <tr>
+    <td align="center" width="80">🥈</td>
+    <td>
+      <b>2nd Place, BNB Chain Hackathon Indonesia</b><br/>
+      Finance Track · Project: <a href="https://github.com/sama-fi">SAMA</a>
+    </td>
+  </tr>
+</table>
 
-###
+<br/>
+
+## 🚀 Featured Project
+
+<table>
+  <tr>
+    <td>
+      <h3>🔹 <a href="https://github.com/sama-fi">SAMA</a></h3>
+      <i>"Find the other side of your rebalance."</i>
+      <br/><br/>
+      Wallet-to-wallet matching for tokenized US stocks and ETFs on BNB Chain.
+      SAMA pairs wallets whose rebalances are opposite, including loops of three or more wallets,
+      and settles them directly, so matched trades skip pool fees and price impact.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/2nd_Place-BNB_Chain_Hackathon_Indonesia-2563EB?style=flat-square" />
+      <img src="https://img.shields.io/badge/Live-BNB_Chain_Mainnet-2563EB?style=flat-square&logo=bnbchain&logoColor=white" />
+      <br/>
+      <img src="https://img.shields.io/badge/Solidity-1E40AF?style=flat-square&logo=solidity&logoColor=white" />
+      <img src="https://img.shields.io/badge/Next.js-1E40AF?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-1E40AF?style=flat-square&logo=typescript&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## 🛠️ Tech Stack
+
+<table align="center">
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,css,bootstrap" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,py,rust,graphql,postgres,mongodb,redis" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Web3 & Infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=solidity,docker,nginx,aws" /></td>
+  </tr>
+</table>
+
+<br/>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=edison-alpha&theme=tokyonight&hide_border=true&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=edison-alpha&theme=tokyonight&column=6&margin-w=8&no-frame=true&no-bg=true" alt="trophies" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edison-alpha/edison-alpha/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/edison-alpha/edison-alpha/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/edison-alpha/edison-alpha/output/pacman-contribution-graph.svg">
 </picture>
-
-###

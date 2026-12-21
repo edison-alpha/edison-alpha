@@ -1,5 +1,4 @@
-
-<img width="2172" height="724" alt="de8a5924-fb9a-4288-a37d-61082204bda2" src="https://github.com/user-attachments/assets/445a27df-423d-4c30-a7a5-2e817b5b5a72" />
+<img src="./assets/sky.png" width="100%" alt="edison-alpha · Full-stack developer">
 
 <p align="center">
   I build web apps and smart contracts for trading and portfolio management.
@@ -20,13 +19,32 @@ SAMA helps people rebalance portfolios of tokenized stocks. When two wallets wan
 The current demo runs on **Solana Devnet** and uses **CoinGecko** prices.
 
 <a href="https://coinvestasi.com/berita/indonesia-web3-hackathon-2026">
-  <img src="./assets/award.svg" width="100%" alt="SAMA won 2nd place in Finance &amp; Commerce at Indonesia Web3 Hackathon 2026, co-organized by BNB Chain. View results on Coinvestasi.">
+  <img src="./assets/award.png" width="100%" alt="SAMA won 2nd place in Finance &amp; Commerce at Indonesia Web3 Hackathon 2026, co-organized by BNB Chain. View results on Coinvestasi.">
 </a>
 
 ## Tech stack
 
-**Frontend** &nbsp; TypeScript · React · Next.js · Tailwind CSS
+### Languages & frontend
 
-**Backend &amp; Web3** &nbsp; Node.js · GraphQL · Python · Rust · Solidity
+<p align="center">
+  <img src="./assets/typescript.png" width="410" alt="TypeScript, JavaScript, React">
+  <img src="./assets/nextdotjs.png" width="410" alt="Next.js, Tailwind, CSS3">
+</p>
 
-**Data &amp; infrastructure** &nbsp; PostgreSQL · MongoDB · Redis · Docker · Nginx · AWS
+### Frameworks, backend & Web3
+
+<p align="center">
+  <img src="./assets/bootstrap.png" width="410" alt="Bootstrap, Node.js, GraphQL">
+  <img src="./assets/python.png" width="410" alt="Python, Rust, Solidity">
+</p>
+
+### Data & infrastructure
+
+<p align="center">
+  <img src="./assets/postgresql.png" width="410" alt="PostgreSQL, MongoDB, Redis">
+  <img src="./assets/docker.png" width="410" alt="Docker, Nginx, AWS">
+</p>
+
+<a href="https://github.com/edison-alpha?tab=overview">
+  <img src="./assets/activity.png" width="100%" alt="GitHub contribution calendar for edison-alpha">
+</a>
